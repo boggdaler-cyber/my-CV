@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>CV — Ємельянов Богдан</title>
+</head>
+<body>
+
+<div class="page" id="page">
+
+    <aside class="sidebar">
+        <div class="avatar-block">
+            <div class="avatar-circle">БЄ</div>
+            <h1>Ємельянов Богдан</h1>
+            <p class="role">Студент | Кібербезпека</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <h3>Контакти</h3>
+            <ul>
+                <li>📧 <a href="mailto:bohdan.yemelanov@gmail.com">Boggdaler@gmail.com</a></li>
+                <li>📱 +380 66 234 00 00</li>
+                <li>📍 Харків, Україна</li>
+                <li>🔗 <a href="https://github.com/boggdaler-cyber" target="_blank">https://github.com/boggdaler-cyber</a></li>
+            </ul>
+        </nav>
+
+        <nav class="sidebar-nav">
+            <h3>Навички</h3>
+            <ul>
+                <li>HTML / CSS / JavaScript</li>
+                <li>Python (базовий)</li>
+                <li>Linux / Bash</li>
+                <li>Комп'ютерні мережі</li>
+                <li>SQL (основи)</li>
+                <li>Git</li>
+            </ul>
+        </nav>
+
+        <nav class="sidebar-nav">
+            <h3>Мови</h3>
+            <ul>
+                <li>Українська — рідна</li>
+                <li>Англійська — B1</li>
+            </ul>
+        </nav>
+
+        <!-- Перемикач теми -->
+        <div class="theme-control">
+            <label class="theme-switcher">
+                <span id="theme-label">☀️ Денна тема</span>
+                <input type="checkbox" id="theme-toggle">
+                <span class="toggle-track"><span class="toggle-thumb"></span></span>
+            </label>
+        </div>
+    </aside>
+
+    <div class="main-wrap">
+        <main class="content">
+
+            <section>
+                <h2>Про себе</h2>
+                <p>
+                    Студент 2-го курсу спеціальності «Кібербезпека» Національного університету
+                    «Львівська політехніка». Захоплююся інформаційною безпекою,
+                    мережевими технологіями та програмуванням. Прагну розвиватися у сфері
+                    захисту інформаційних систем. Відповідальний, цілеспрямований, вмію
+                    працювати в команді та самостійно.
+                </p>
+            </section>
+
+            <section>
+                <h2>Освіта</h2>
+                <article>
+                    <strong>НУ «Львівська політехніка»</strong>
+                    <span class="year">2021 — 2025</span>
+                    <p>Спеціальність: Кібербезпека (125), 2 курс</p>
+                </article>
+                <article>
+                    <strong>Харківська гімназія №14</strong>
+                    <span class="year">2009 — 2021</span>
+                    <p>Атестат з відзнакою. Профільні предмети: математика, інформатика</p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Коментарі попередніх роботодавців</h2>
+                <p class="hint" id="comments-hint">Завантаження коментарів з API...</p>
+                <div id="comments-container"></div>
+            </section>
+
+            <section>
+                <h2>Проєкти</h2>
+                <article>
+                    <strong>Мережевий сканер портів</strong>
+                    <p>Навчальний проєкт на Python — сканування відкритих портів, базовий аналіз мережі</p>
+                </article>
+                <article>
+                    <strong>CV-сайт (ця сторінка)</strong>
+                    <p>Верстка особистого резюме: HTML/CSS/JS, dark mode, localStorage, Formspree</p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Особисті якості</h2>
+                <ul>
+                    <li>Аналітичне мислення</li>
+                    <li>Уважність до деталей</li>
+                    <li>Відповідальність</li>
+                    <li>Ініціативність</li>
+                    <li>Швидке навчання</li>
+                </ul>
+            </section>
+
+        </main>
+
+        <footer>
+            <h3>Дані браузера (localStorage)</h3>
+            <div id="footer-storage" class="storage-grid"></div>
+            <p class="footer-copy">Ємельянов Богдан Сергійович &copy; 2026</p>
+        </footer>
+    </div>
+</div>
+
+<!-- Модальне вікно -->
+<div class="modal" id="feedback-modal">
+    <div class="modal-content">
+        <button class="close-btn" id="close-modal" type="button">&times;</button>
+        <div class="modal-header">
+            <span class="modal-icon">💬</span>
+            <h2>Зворотній зв'язок</h2>
+        </div>
+        <p>Залишіть свої контактні дані — я зв'яжусь з вами найближчим часом.</p>
+        <form id="feedback-form" action="https://formspree.io/f/xkoeodjq" method="POST">
+            <div class="form-group">
+                <label for="f-name">Ім'я</label>
+                <input type="text" id="f-name" name="name" placeholder="Ваше ім'я" required>
+            </div>
+            <div class="form-group">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="email" placeholder="email@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="f-phone">Телефон</label>
+                <input type="tel" id="f-phone" name="phone" placeholder="+380XXXXXXXXX" required>
+            </div>
+            <div class="form-group">
+                <label for="f-msg">Повідомлення</label>
+                <textarea id="f-msg" name="message" rows="4" placeholder="Ваше повідомлення..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
